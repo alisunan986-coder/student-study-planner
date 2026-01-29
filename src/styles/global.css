@@ -1,0 +1,66 @@
+@import "./layout.css";
+@import "./navbar.css";
+@import "./forms.css";
+@import "./cards.css";
+
+:root {
+  --bg: #f6f7fb;
+  --panel: #ffffff;
+  --text: #121826;
+  --muted: #5b6475;
+  --border: rgba(18, 24, 38, 0.12);
+  --primary: #3b6cff;
+  --primary-2: #2952cc;
+  --danger: #c81e1e;
+  --warning: #b45309;
+  --success: #047857;
+  --shadow: 0 10px 30px rgba(18, 24, 38, 0.08);
+  --radius: 14px;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --bg: #0b1220;
+  --panel: #0f1a2f;
+  --text: #e8ecf6;
+  --muted: rgba(232, 236, 246, 0.72);
+  --border: rgba(232, 236, 246, 0.12);
+  --primary: #7aa2ff;
+  --primary-2: #5b86ff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial,
+    Noto Sans, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: radial-gradient(1200px 600px at 20% 0%, rgba(59, 108, 255, 0.12), transparent 60%),
+    radial-gradient(900px 500px at 90% 10%, rgba(4, 120, 87, 0.10), transparent 55%),
+    var(--bg);
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(59, 108, 255, 0.25);
+}
+
+

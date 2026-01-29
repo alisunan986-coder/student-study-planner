@@ -1,0 +1,8 @@
+/*
+  Main stylesheet entry for the Student Learning Planner.
+  We keep this file very small and delegate real styles
+  to the files inside src/styles for better organisation.
+*/
+
+@import "./styles/global.css";
+
